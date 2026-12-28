@@ -9,7 +9,7 @@ dependencies {
     implementation("net.dv8tion:JDA:${property("jdaVersion")}")
 
     testImplementation("io.papermc.paper:paper-api:${property("paperApiVersion")}")
-    testImplementation("com.h2database:h2:2.5.252")
+    testImplementation("com.h2database:h2:2.6.260")
     testRuntimeOnly("org.slf4j:slf4j-simple:${property("slf4jVersion")}")
 }
 
